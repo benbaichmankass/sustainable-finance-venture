@@ -23038,7 +23038,7 @@ window.SFV_DATA = {
   }
  ],
  "meta": {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "repo": "benbaichmankass/sustainable-finance-venture",
   "private": false,
   "overlays": [],
