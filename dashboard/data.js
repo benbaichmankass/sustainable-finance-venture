@@ -2251,12 +2251,12 @@ window.SFV_DATA = {
    "Label": "US federal funds target rate (upper)",
    "Value": "4.0",
    "Unit": "%",
-   "As_Of": "2026-11-29",
+   "As_Of": "2026-11-30",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "0.25",
    "Direction": "flat",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2013-01-01",
    "Note": "FRED series DFEDTARU."
@@ -2266,12 +2266,12 @@ window.SFV_DATA = {
    "Label": "ECB main refinancing operations rate",
    "Value": "2.65",
    "Unit": "%",
-   "As_Of": "2026-11-29",
+   "As_Of": "2026-11-30",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "0.5",
    "Direction": "flat",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=5000&format=jsondata",
    "Note": "ECB Data Portal, daily level."
@@ -2279,14 +2279,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-04",
    "Label": "ICE BofA EM high-yield corporate OAS",
-   "Value": "4.52",
+   "Value": "4.34",
    "Unit": "pp",
-   "As_Of": "2026-11-26",
-   "Chg_1m": "0.83",
-   "Chg_3m": "1.64",
-   "Chg_12m": "0.97",
+   "As_Of": "2026-11-27",
+   "Chg_1m": "0.68",
+   "Chg_3m": "1.48",
+   "Chg_12m": "0.75",
    "Direction": "up",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLEMHBHYCRPIOAS&cosd=2013-01-01",
    "Note": "Option-adjusted spread. Wider = investors demanding more to hold EM credit risk. FRED serves this series from 2023-07 only, whatever start date is requested - so its chart is a shorter window than the others. The footer on each chart states its own range."
@@ -2301,7 +2301,7 @@ window.SFV_DATA = {
    "Chg_3m": "1.07",
    "Chg_12m": "2.89",
    "Direction": "up",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
    "Note": "3-month running mean anomaly, one observation per overlapping season. Above +0.5 El Nino, below -0.5 La Nina."
@@ -2309,14 +2309,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-12",
    "Label": "EUR/ILS reference rate",
-   "Value": "3.6261",
+   "Value": "3.6069",
    "Unit": "ILS per EUR",
-   "As_Of": "2026-11-27",
-   "Chg_1m": "0.146",
-   "Chg_3m": "0.1627",
-   "Chg_12m": "-0.1238",
+   "As_Of": "2026-11-30",
+   "Chg_1m": "0.1389",
+   "Chg_3m": "0.1457",
+   "Chg_12m": "-0.1747",
    "Direction": "up",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://data-api.ecb.europa.eu/service/data/EXR/D.ILS.EUR.SP00.A?lastNObservations=5000&format=jsondata",
    "Note": "ECB daily reference rate. Relevant to a euro-denominated tranche placed with EU investors."
@@ -2326,12 +2326,12 @@ window.SFV_DATA = {
    "Label": "Bank of Israel policy rate",
    "Value": "3.25",
    "Unit": "%",
-   "As_Of": "2026-11-29",
+   "As_Of": "2026-11-30",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "-0.75",
    "Direction": "flat",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/MNT_RIB_BOI_D/?format=sdmx-json&lastNObservations=4000",
    "Note": "BOI nominal interest rate, series MNT_RIB_BOI_D. The local funding cost for the Israel pilot and the discount rate on any shekel structure."
@@ -2354,14 +2354,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-13",
    "Label": "USD/ILS representative rate",
-   "Value": "3.293",
+   "Value": "3.315",
    "Unit": "ILS per USD",
-   "As_Of": "2026-11-27",
-   "Chg_1m": "0.165",
-   "Chg_3m": "0.299",
-   "Chg_12m": "0.021",
+   "As_Of": "2026-11-30",
+   "Chg_1m": "0.201",
+   "Chg_3m": "0.329",
+   "Chg_12m": "0.062",
    "Direction": "up",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS/?format=sdmx-json&lastNObservations=4000",
    "Note": "BOI representative rate. The dominant pair for the Israel pilot - most hard-currency tranching would be dollar-denominated."
@@ -2391,7 +2391,7 @@ window.SFV_DATA = {
    "Chg_3m": "0.16",
    "Chg_12m": "0.72",
    "Direction": "down",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2013-01-01",
    "Note": "The long-rate anchor. Fed funds prices the short end; a 15-25 year PL-2 PPA asset is discounted off something much closer to this."
@@ -2406,7 +2406,7 @@ window.SFV_DATA = {
    "Chg_3m": "-5.12",
    "Chg_12m": "29.66",
    "Direction": "down",
-   "Fetched_At": "2026-11-29T15:38:25+00:00",
+   "Fetched_At": "2026-11-30T19:19:59+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2013-01-01",
    "Note": "Europe Brent spot, FRED DCOILBRENTEU. Sits behind both the tariff environment for PL-2 and the fuel and fertiliser costs feeding into MAC-06."
@@ -15968,9 +15968,9 @@ window.SFV_DATA = {
    "Parent_ID": "DRV-01",
    "Title": "RT-3 — Monitoring and early-warning system",
    "Category": "Risk tools",
-   "Baseline_Drive_Hash": "ad5bde6d9ad7355bfed7a12a4dfe564df0837fa8e8009c91fb63cd00cbc264d1",
-   "Baseline_Repo_Hash": "ad5bde6d9ad7355bfed7a12a4dfe564df0837fa8e8009c91fb63cd00cbc264d1",
-   "Last_Synced_At": "2026-11-30T15:50:35Z",
+   "Baseline_Drive_Hash": "50b1a7c72f56b00b471fc2fae7e91b0aa1ab92e95acb35c4080a100ecb499385",
+   "Baseline_Repo_Hash": "50b1a7c72f56b00b471fc2fae7e91b0aa1ab92e95acb35c4080a100ecb499385",
+   "Last_Synced_At": "2026-12-01T07:05:35Z",
    "Status": "Synced"
   },
   {
@@ -16267,9 +16267,9 @@ window.SFV_DATA = {
    "Parent_ID": "DRV-01",
    "Title": "Memo 6: The climate financing gap and how to measure a response",
    "Category": "Synthesis memos",
-   "Baseline_Drive_Hash": "7caf719bae3188c66464ee165a2762233c918f4a47a4de81e764c803ba3f452e",
-   "Baseline_Repo_Hash": "7caf719bae3188c66464ee165a2762233c918f4a47a4de81e764c803ba3f452e",
-   "Last_Synced_At": "2026-11-30T15:51:06Z",
+   "Baseline_Drive_Hash": "94707665c8d5d685e6feb110f782d2ab5dd6ed88c359f5757c395faac502ecb5",
+   "Baseline_Repo_Hash": "94707665c8d5d685e6feb110f782d2ab5dd6ed88c359f5757c395faac502ecb5",
+   "Last_Synced_At": "2026-12-01T07:06:01Z",
    "Status": "Synced"
   },
   {
@@ -16900,7 +16900,7 @@ window.SFV_DATA = {
     4.0
    ],
    [
-    "2026-11-29",
+    "2026-11-30",
     4.0
    ]
   ],
@@ -17478,7 +17478,7 @@ window.SFV_DATA = {
     2.65
    ],
    [
-    "2026-11-29",
+    "2026-11-30",
     2.65
    ]
   ],
@@ -18008,15 +18008,11 @@ window.SFV_DATA = {
     3.25
    ],
    [
-    "2026-11-29",
+    "2026-11-30",
     3.25
    ]
   ],
   "MAC-04": [
-   [
-    "2023-11-30",
-    5.68
-   ],
    [
     "2023-12-31",
     5.38
@@ -18158,8 +18154,8 @@ window.SFV_DATA = {
     3.88
    ],
    [
-    "2026-11-26",
-    4.52
+    "2026-11-27",
+    4.34
    ]
   ],
   "MAC-06": [
@@ -19892,8 +19888,8 @@ window.SFV_DATA = {
     3.495
    ],
    [
-    "2026-11-27",
-    3.6261
+    "2026-11-30",
+    3.6069
    ]
   ],
   "MAC-13": [
@@ -20470,8 +20466,8 @@ window.SFV_DATA = {
     3.118
    ],
    [
-    "2026-11-27",
-    3.293
+    "2026-11-30",
+    3.315
    ]
   ],
   "MAC-14": [
@@ -22618,7 +22614,7 @@ window.SFV_DATA = {
    "title": "Memo 6: The climate financing gap and how to measure a response",
    "summary": "",
    "words": 422,
-   "body": "# Memo 6: The climate financing gap and how to measure a response\n\n**Status:** Outline — not yet written · **Covers:** LC-06 (Climate and adaptation finance: gap sizing and instruments), LC-26 (Impact-evaluation method advances) · **Last updated:** 2026-08-22\n\n> **This is a stub, and deliberately so.** The memo has a row in data/synthesis-memos.csv and a path the dashboard links to, so the file has to exist. What it must not do is pretend to a synthesis that has not happened. What follows is the scope, the evidence already on file, and what is missing — which is information. A plausible-sounding summary would not be.\n\nThe financing-gap number and how to measure a response to it. The gap side now has an authoritative anchor; the measurement side has none.\n\n## Components feeding this memo\n\n| Component | Priority | Status | Anchors | Target |\n| :---- | :---- | :---- | :---- | :---- |\n| **LC-06** Climate and adaptation finance: gap sizing and instruments | P1 | In progress | LIT-040 | 8 |\n| **LC-26** Impact-evaluation method advances | P3 | Not started | — | 8 |\n\n**1 anchor slot filled** across 2 components.\n\n## What is already established\n\n- LIT-040 (CPI 2024\\) closes the gap-magnitude question: adaptation finance reached USD 76bn in 2022 against modelled needs of USD 212bn/yr for 2024-2030 — about a third. 19% went to LDCs, 2% to SIDS, and 92% of tracked adaptation finance is public.  \n- The more useful finding is a documented absence. Flows are tracked at commitment level by intermediary, and private and domestic-budget adaptation finance is described as 'opaque', so NOBODY can say what share reaches households. The component's third question is a data gap, not an open question — and 92% public is itself the argument for a private poolable instrument.  \n- LC-26 (impact-evaluation method advances) is untouched and supplies the measurement half. Until it is read this memo has one leg.\n\n## What has to happen before this can be drafted\n\n- **LC-06** (P1) — 7 more anchors. Search terms on file: adaptation finance gap; UNEP adaptation gap report; climate finance flows; energy access financing gap; adaptation finance household level; locally led adaptation finance  \n- **LC-26** (P3) — 8 more anchors. Search terms on file: cluster randomized trial power; intracluster correlation development; pre-analysis plan; multiple hypothesis testing experiments; stepped wedge design; spillover effects experiments; randomization inference\n\n## Sources on file\n\n- **LIT-040** — Climate Policy Initiative 2024 \\- Global Landscape of Climate Finance 2024: Insights for COP29 (Reviewed)\n\n"
+   "body": "# Memo 6: The climate financing gap and how to measure a response\n\n**Status:** Outline — not yet written · **Covers:** LC-06 (Climate and adaptation finance: gap sizing and instruments), LC-26 (Impact-evaluation method advances) · **Last updated:** 2026-08-22\n\n> **This is a stub, and deliberately so.** The memo has a row in `data/synthesis-memos.csv` and a path the dashboard links to, so the file has to exist. What it must not do is pretend to a synthesis that has not happened. What follows is the scope, the evidence already on file, and what is missing — which is information. A plausible-sounding summary would not be.\n\nThe financing-gap number and how to measure a response to it. The gap side now has an authoritative anchor; the measurement side has none.\n\n## Components feeding this memo\n\n| Component | Priority | Status | Anchors | Target |\n| :---- | :---- | :---- | :---- | :---- |\n| **LC-06** Climate and adaptation finance: gap sizing and instruments | P1 | In progress | LIT-040 | 8 |\n| **LC-26** Impact-evaluation method advances | P3 | Not started | — | 8 |\n\n**1 anchor slot filled** across 2 components.\n\n## What is already established\n\n- LIT-040 (CPI 2024\\) closes the gap-magnitude question: adaptation finance reached USD 76bn in 2022 against modelled needs of USD 212bn/yr for 2024-2030 — about a third. 19% went to LDCs, 2% to SIDS, and 92% of tracked adaptation finance is public.  \n- The more useful finding is a documented absence. Flows are tracked at commitment level by intermediary, and private and domestic-budget adaptation finance is described as 'opaque', so NOBODY can say what share reaches households. The component's third question is a data gap, not an open question — and 92% public is itself the argument for a private poolable instrument.  \n- LC-26 (impact-evaluation method advances) is untouched and supplies the measurement half. Until it is read this memo has one leg.\n\n## What has to happen before this can be drafted\n\n- **LC-06** (P1) — 7 more anchors. Search terms on file: adaptation finance gap; UNEP adaptation gap report; climate finance flows; energy access financing gap; adaptation finance household level; locally led adaptation finance  \n- **LC-26** (P3) — 8 more anchors. Search terms on file: cluster randomized trial power; intracluster correlation development; pre-analysis plan; multiple hypothesis testing experiments; stepped wedge design; spillover effects experiments; randomization inference\n\n## Sources on file\n\n- **LIT-040** — Climate Policy Initiative 2024 \\- Global Landscape of Climate Finance 2024: Insights for COP29 (`Reviewed`)\n\n"
   },
   {
    "path": "literature/notes/memo-7-can-these-cash-flows-be-modelled.md",
@@ -22808,7 +22804,7 @@ window.SFV_DATA = {
    "title": "Monitoring and early-warning system",
    "summary": "",
    "words": 636,
-   "body": "# RT-3 — Monitoring and early-warning system\n\n**Status:** Specified, not built · **Version:** 0.0 (draft spec) · **Product lines:** PL-1, PL-2 · **Blocked by:** RT-1\n\n## Purpose\n\nTrack portfolio performance against expectation and raise alerts early enough to act.\n\nTwo audiences, and they need different things:\n\n- **Operations** — which groups need attention this week.  \n- **The first-loss provider** — is the junior tranche performing as underwritten. LIT-013 makes documented monitoring part of what a DFI evaluates when deciding whether to fund a junior layer, so this tool is partly a fundraising instrument.\n\n## Design\n\n### Levels\n\n| Level | Watching for |\n| :---- | :---- |\n| Loan | days past due, partial payment, restructure, claim |\n| Group | arrears concentration, attendance decline, cycle disruption, savings falling off |\n| Portfolio | vintage curves against expectation, geographic concentration, delinquency migration |\n| Environment | shocks that move whole cohorts at once — see the macro watchlist |\n\n**Group level is where the early signal lives.** By the time a loan is 30 days past due, the information is old. Attendance dropping or savings contributions thinning are visible earlier and are observable in data the group already produces.\n\n### Alerts\n\nEvery alert carries: what fired, the threshold crossed, the trend that led to it, and a suggested action. An alert that only says \"group 14 is deteriorating\" transfers work rather than reducing it.\n\n**Alert fatigue is the failure mode to design against.** A system that fires constantly gets ignored, and an ignored monitoring system is worse than none because it creates false confidence. Thresholds should start deliberately conservative and be tuned against observed false-positive rates.\n\n### Environmental layer\n\nCommunity portfolios fail in correlated ways. A drought, a price spike, a remittance disruption hits every group in a region simultaneously — which is exactly the risk that diversification within a single product line does not address. The monitoring system should ingest the indicators tracked in data/macro-indicators.csv so that a regional cluster of alerts is interpreted as one shock rather than fifteen unrelated problems.\n\n## Versioning\n\n| Bump | Means |\n| :---- | :---- |\n| Major | Alert definitions change so that historical alert rates are no longer comparable |\n| Minor | New alert type, new data source |\n| Patch | Threshold tuning within an existing definition |\n\nAlert history retains the version that produced it, for the same reason RT-2 decisions do.\n\n### History\n\n| Date | Version | Change |\n| :---- | :---- | :---- |\n| 2026-07-30 | 0.0 | Initial specification. |\n\n## Tests\n\nNot yet written. Planned:\n\n- **Synthetic-portfolio replay** — construct portfolios with known deterioration patterns and assert the right alerts fire at the right time. This is how the tool gets tested before a real portfolio exists.  \n- **Known-shock replay** — replay a historical shock (a drought season, a currency move) and check the environmental layer catches it.  \n- **False-positive rate** — measured against a stable synthetic portfolio; a healthy portfolio must stay quiet.  \n- **Lead-time measurement** — for each alert type, how far ahead of the loss does it fire? An alert with zero lead time is a report, not a warning.  \n- **Threshold-boundary tests** — no flapping when a metric sits on the line.\n\n## Open questions\n\n- What lead time is achievable? Unknown until there is real data. It determines whether the tool is genuinely preventive or merely diagnostic.  \n- Which group-level signals degrade first? Testable in the pilot and worth designing the pilot to answer.  \n- How do alerts reach the field — and who acts on them? A system that alerts head office about a group nobody visits changes nothing.  \n- What does the first-loss provider need to see, and how often? Worth asking PT-07 directly rather than guessing.\n\n"
+   "body": "# RT-3 — Monitoring and early-warning system\n\n**Status:** Specified, not built · **Version:** 0.0 (draft spec) · **Product lines:** PL-1, PL-2 · **Blocked by:** RT-1\n\n## Purpose\n\nTrack portfolio performance against expectation and raise alerts early enough to act.\n\nTwo audiences, and they need different things:\n\n- **Operations** — which groups need attention this week.  \n- **The first-loss provider** — is the junior tranche performing as underwritten. LIT-013 makes documented monitoring part of what a DFI evaluates when deciding whether to fund a junior layer, so this tool is partly a fundraising instrument.\n\n## Design\n\n### Levels\n\n| Level | Watching for |\n| :---- | :---- |\n| Loan | days past due, partial payment, restructure, claim |\n| Group | arrears concentration, attendance decline, cycle disruption, savings falling off |\n| Portfolio | vintage curves against expectation, geographic concentration, delinquency migration |\n| Environment | shocks that move whole cohorts at once — see the macro watchlist |\n\n**Group level is where the early signal lives.** By the time a loan is 30 days past due, the information is old. Attendance dropping or savings contributions thinning are visible earlier and are observable in data the group already produces.\n\n### Alerts\n\nEvery alert carries: what fired, the threshold crossed, the trend that led to it, and a suggested action. An alert that only says \"group 14 is deteriorating\" transfers work rather than reducing it.\n\n**Alert fatigue is the failure mode to design against.** A system that fires constantly gets ignored, and an ignored monitoring system is worse than none because it creates false confidence. Thresholds should start deliberately conservative and be tuned against observed false-positive rates.\n\n### Environmental layer\n\nCommunity portfolios fail in correlated ways. A drought, a price spike, a remittance disruption hits every group in a region simultaneously — which is exactly the risk that diversification within a single product line does not address. The monitoring system should ingest the indicators tracked in `data/macro-indicators.csv` so that a regional cluster of alerts is interpreted as one shock rather than fifteen unrelated problems.\n\n## Versioning\n\n| Bump | Means |\n| :---- | :---- |\n| Major | Alert definitions change so that historical alert rates are no longer comparable |\n| Minor | New alert type, new data source |\n| Patch | Threshold tuning within an existing definition |\n\nAlert history retains the version that produced it, for the same reason RT-2 decisions do.\n\n### History\n\n| Date | Version | Change |\n| :---- | :---- | :---- |\n| 2026-07-30 | 0.0 | Initial specification. |\n\n## Tests\n\nNot yet written. Planned:\n\n- **Synthetic-portfolio replay** — construct portfolios with known deterioration patterns and assert the right alerts fire at the right time. This is how the tool gets tested before a real portfolio exists.  \n- **Known-shock replay** — replay a historical shock (a drought season, a currency move) and check the environmental layer catches it.  \n- **False-positive rate** — measured against a stable synthetic portfolio; a healthy portfolio must stay quiet.  \n- **Lead-time measurement** — for each alert type, how far ahead of the loss does it fire? An alert with zero lead time is a report, not a warning.  \n- **Threshold-boundary tests** — no flapping when a metric sits on the line.\n\n## Open questions\n\n- What lead time is achievable? Unknown until there is real data. It determines whether the tool is genuinely preventive or merely diagnostic.  \n- Which group-level signals degrade first? Testable in the pilot and worth designing the pilot to answer.  \n- How do alerts reach the field — and who acts on them? A system that alerts head office about a group nobody visits changes nothing.  \n- What does the first-loss provider need to see, and how often? Worth asking PT-07 directly rather than guessing.\n\n"
   },
   {
    "path": "risk-tools/rt-4-impact-evaluation.md",
@@ -23038,7 +23034,7 @@ window.SFV_DATA = {
   }
  ],
  "meta": {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "repo": "benbaichmankass/sustainable-finance-venture",
   "private": false,
   "overlays": [],
