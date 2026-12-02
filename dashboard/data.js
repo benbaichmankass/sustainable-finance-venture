@@ -2251,12 +2251,12 @@ window.SFV_DATA = {
    "Label": "US federal funds target rate (upper)",
    "Value": "4.0",
    "Unit": "%",
-   "As_Of": "2026-11-30",
+   "As_Of": "2026-12-01",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "0.25",
    "Direction": "flat",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2013-01-01",
    "Note": "FRED series DFEDTARU."
@@ -2266,12 +2266,12 @@ window.SFV_DATA = {
    "Label": "ECB main refinancing operations rate",
    "Value": "2.65",
    "Unit": "%",
-   "As_Of": "2026-11-30",
+   "As_Of": "2026-12-02",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "0.5",
    "Direction": "flat",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=5000&format=jsondata",
    "Note": "ECB Data Portal, daily level."
@@ -2279,14 +2279,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-04",
    "Label": "ICE BofA EM high-yield corporate OAS",
-   "Value": "4.34",
+   "Value": "4.15",
    "Unit": "pp",
-   "As_Of": "2026-11-27",
-   "Chg_1m": "0.68",
-   "Chg_3m": "1.48",
-   "Chg_12m": "0.75",
+   "As_Of": "2026-11-30",
+   "Chg_1m": "0.41",
+   "Chg_3m": "1.34",
+   "Chg_12m": "0.57",
    "Direction": "up",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLEMHBHYCRPIOAS&cosd=2013-01-01",
    "Note": "Option-adjusted spread. Wider = investors demanding more to hold EM credit risk. FRED serves this series from 2023-07 only, whatever start date is requested - so its chart is a shorter window than the others. The footer on each chart states its own range."
@@ -2294,14 +2294,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-07",
    "Label": "ENSO / Oceanic Nino Index",
-   "Value": "2.46",
+   "Value": "2.51",
    "Unit": "degC anomaly",
    "As_Of": "2026 ASO",
-   "Chg_1m": "0.3",
-   "Chg_3m": "1.07",
-   "Chg_12m": "2.89",
+   "Chg_1m": "0.35",
+   "Chg_3m": "1.12",
+   "Chg_12m": "2.94",
    "Direction": "up",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
    "Note": "3-month running mean anomaly, one observation per overlapping season. Above +0.5 El Nino, below -0.5 La Nina."
@@ -2309,14 +2309,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-12",
    "Label": "EUR/ILS reference rate",
-   "Value": "3.6069",
+   "Value": "3.5377",
    "Unit": "ILS per EUR",
-   "As_Of": "2026-11-30",
-   "Chg_1m": "0.1389",
-   "Chg_3m": "0.1457",
-   "Chg_12m": "-0.1747",
+   "As_Of": "2026-12-01",
+   "Chg_1m": "0.0427",
+   "Chg_3m": "0.073",
+   "Chg_12m": "-0.2437",
    "Direction": "up",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://data-api.ecb.europa.eu/service/data/EXR/D.ILS.EUR.SP00.A?lastNObservations=5000&format=jsondata",
    "Note": "ECB daily reference rate. Relevant to a euro-denominated tranche placed with EU investors."
@@ -2326,12 +2326,12 @@ window.SFV_DATA = {
    "Label": "Bank of Israel policy rate",
    "Value": "3.25",
    "Unit": "%",
-   "As_Of": "2026-11-30",
+   "As_Of": "2026-12-01",
    "Chg_1m": "0.0",
    "Chg_3m": "0.0",
    "Chg_12m": "-0.75",
    "Direction": "flat",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/BR/1.0/MNT_RIB_BOI_D/?format=sdmx-json&lastNObservations=4000",
    "Note": "BOI nominal interest rate, series MNT_RIB_BOI_D. The local funding cost for the Israel pilot and the discount rate on any shekel structure."
@@ -2354,14 +2354,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-13",
    "Label": "USD/ILS representative rate",
-   "Value": "3.315",
+   "Value": "3.257",
    "Unit": "ILS per USD",
-   "As_Of": "2026-11-30",
-   "Chg_1m": "0.201",
-   "Chg_3m": "0.329",
-   "Chg_12m": "0.062",
+   "As_Of": "2026-12-01",
+   "Chg_1m": "0.139",
+   "Chg_3m": "0.285",
+   "Chg_12m": "-0.008",
    "Direction": "up",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/BOI.STATISTICS/EXR/1.0/RER_USD_ILS/?format=sdmx-json&lastNObservations=4000",
    "Note": "BOI representative rate. The dominant pair for the Israel pilot - most hard-currency tranching would be dollar-denominated."
@@ -2384,14 +2384,14 @@ window.SFV_DATA = {
   {
    "ID": "MAC-15",
    "Label": "US 10-year Treasury yield",
-   "Value": "4.85",
+   "Value": "4.93",
    "Unit": "%",
-   "As_Of": "2026-11-25",
-   "Chg_1m": "-0.15",
-   "Chg_3m": "0.16",
-   "Chg_12m": "0.72",
+   "As_Of": "2026-11-30",
+   "Chg_1m": "-0.06",
+   "Chg_3m": "0.23",
+   "Chg_12m": "0.82",
    "Direction": "down",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2013-01-01",
    "Note": "The long-rate anchor. Fed funds prices the short end; a 15-25 year PL-2 PPA asset is discounted off something much closer to this."
@@ -2406,7 +2406,7 @@ window.SFV_DATA = {
    "Chg_3m": "-5.12",
    "Chg_12m": "29.66",
    "Direction": "down",
-   "Fetched_At": "2026-11-30T19:19:59+00:00",
+   "Fetched_At": "2026-12-02T02:42:17+00:00",
    "Status": "ok",
    "Source_URL": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=2013-01-01",
    "Note": "Europe Brent spot, FRED DCOILBRENTEU. Sits behind both the tariff environment for PL-2 and the fuel and fertiliser costs feeding into MAC-06."
@@ -16328,10 +16328,6 @@ window.SFV_DATA = {
  "macroSeries": {
   "MAC-01": [
    [
-    "2014-12-31",
-    0.25
-   ],
-   [
     "2015-01-31",
     0.25
    ],
@@ -16902,13 +16898,13 @@ window.SFV_DATA = {
    [
     "2026-11-30",
     4.0
+   ],
+   [
+    "2026-12-01",
+    4.0
    ]
   ],
   "MAC-02": [
-   [
-    "2014-12-31",
-    0.05
-   ],
    [
     "2015-01-31",
     0.05
@@ -17480,6 +17476,10 @@ window.SFV_DATA = {
    [
     "2026-11-30",
     2.65
+   ],
+   [
+    "2026-12-02",
+    2.65
    ]
   ],
   "MAC-03": [
@@ -18010,6 +18010,10 @@ window.SFV_DATA = {
    [
     "2026-11-30",
     3.25
+   ],
+   [
+    "2026-12-01",
+    3.25
    ]
   ],
   "MAC-04": [
@@ -18154,8 +18158,8 @@ window.SFV_DATA = {
     3.88
    ],
    [
-    "2026-11-27",
-    4.34
+    "2026-11-30",
+    4.15
    ]
   ],
   "MAC-06": [
@@ -19283,7 +19287,7 @@ window.SFV_DATA = {
    ],
    [
     "2026 ASO",
-    2.46
+    2.51
    ],
    [
     "2026 DJF",
@@ -19315,10 +19319,6 @@ window.SFV_DATA = {
    ]
   ],
   "MAC-12": [
-   [
-    "2014-12-31",
-    4.72
-   ],
    [
     "2015-01-30",
     4.4475
@@ -19890,13 +19890,13 @@ window.SFV_DATA = {
    [
     "2026-11-30",
     3.6069
+   ],
+   [
+    "2026-12-01",
+    3.5377
    ]
   ],
   "MAC-13": [
-   [
-    "2014-12-31",
-    3.889
-   ],
    [
     "2015-01-30",
     3.924
@@ -20468,6 +20468,10 @@ window.SFV_DATA = {
    [
     "2026-11-30",
     3.315
+   ],
+   [
+    "2026-12-01",
+    3.257
    ]
   ],
   "MAC-14": [
@@ -21622,8 +21626,8 @@ window.SFV_DATA = {
     4.94
    ],
    [
-    "2026-11-25",
-    4.85
+    "2026-11-30",
+    4.93
    ]
   ],
   "MAC-16": [
@@ -23034,7 +23038,7 @@ window.SFV_DATA = {
   }
  ],
  "meta": {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "repo": "benbaichmankass/sustainable-finance-venture",
   "private": false,
   "overlays": [],
